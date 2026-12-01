@@ -1,0 +1,10 @@
+# Local build artifacts
+*.tar.gz
+iperf3-*/
+iperf3-build-*/
+iperf/
+cross-toolchain/
+.zig/
+
+# Superpowers plan/ledger scratch space
+.superpowers/
